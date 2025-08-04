@@ -102,29 +102,31 @@ def main():
                 print(eliminar_elemento )
                 opcion = input("Seleccione una opción: ")
 
+             
                 if opcion == "1":
-                    mostrar_librs()
-                    mostrar_peliculas()
-                    mostrar_canciones()
-                    print("1. Para libro\n2. Para pelicula\n3. Para cancion")
-                    opcionTipo = input("Seleccione si es pelicula, libro o musica: ").strip()
-                    if opcionTipo == "1":
                         tipo = "nombre"
-                        archivo = archivo_libros
+                        archivo = archivo_hamburguesas
                         termino= input("Ingrese el titulo que quieras eliminar: ").lower().strip()
                         eliminar(termino, tipo, archivo)
-                    elif opcionTipo == "2":
+                elif opcion == "2":
                         tipo = "nombre"
-                        archivo = archivo_peliculas
+                        archivo = archivo_chef
                         termino= input("Ingrese el titulo que quieras eliminar: ").lower().strip()
                         eliminar(termino, tipo, archivo)
-                    elif opcionTipo == "3":
+                elif opcion == "3":
                         tipo = "nombre"
-                        archivo = archivo_musica
+                        archivo = archivo_categorias
                         termino= input("Ingrese el titulo que quieras eliminar: ").lower().strip()
                         print(termino)
                         eliminar(termino, tipo, archivo)
-                    else:
+
+                elif opcion == "4":
+                        tipo = "nombre"
+                        archivo = archivo_ingredientes
+                        termino= input("Ingrese el titulo que quieras eliminar: ").lower().strip()
+                        print(termino)
+                        eliminar(termino, tipo, archivo)
+                else:
                         print("Ingrese una opción valida")
 
         elif opcion == "6":  #ver elementos por categoria
